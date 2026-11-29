@@ -487,9 +487,7 @@ $('cats').insertAdjacentHTML('beforebegin',`<section id="idea" class="idea"><h2>
 <textarea id="idT" rows="5" placeholder="Eg: A pink flower handbag with my name on it…"></textarea>
 <div class="two"><div><label for="idMin">Min budget (₹)</label><input id="idMin" type="number" inputmode="numeric" min="0" placeholder="300"></div>
 <div><label for="idMax">Max budget (₹)</label><input id="idMax" type="number" inputmode="numeric" min="0" placeholder="800"></div></div>
-<label class="upl" for="idF">📷 Add reference photos (optional)</label>
-<input id="idF" type="file" accept="image/*" multiple hidden onchange="$('idN').textContent=this.files.length?this.files.length+' photo(s) selected ✅':''">
-<small id="idN"></small>
+
 <button class="btn alt" onclick="sendIdea()">Send Idea via WhatsApp 💬</button></div></section>`);
 function sendIdea(){
  const t=$('idT').value.trim(),a=$('idMin').value,b=$('idMax').value;
