@@ -417,7 +417,7 @@ function drawCart(){const b=$('cartBody');
  b.innerHTML=cart.map((i,k)=>{const c=itemCode(i);return `<div class="ci">${im(i.img,i.name)}<div class="d"><b>${i.name}</b>${c?`<div class="pc">🔖 ${c}</div>`:''}<div class="price">₹${i.price}</div></div>
  <div class="q"><button onclick="qty(${k},-1)">−</button><span>${i.qty}</span><button onclick="qty(${k},1)">+</button></div>
  <button class="rm" onclick="cart.splice(${k},1);save();drawCart()">🗑️</button></div>`}).join('')+
- `<div class="bill"><div><span>Items</span><span>₹${t}</span></div><div><span>🚚 Delivery</span><span class="${delivery(t)?'':'free'}">${delivery(t)?'₹'+delivery(t):'FREE 🎉'}</span></div>${t<1000?`<p class="dnote">Add ₹${1000-t} more for FREE delivery 🎉</p>`:''}<div class="ctot">Total: ₹${t+delivery(t)}</div><small class="dinfo">Delivery: ₹80 under ₹500 · ₹110 for ₹500–₹999 or any bouquet · FREE from ₹1000</small></div><div class="ordbtns"><button class="btn alt" onclick="checkout()">Order via WhatsApp 💬</button></div>`}
+ `<div class="bill"><div><span>Items</span><span>₹${t}</span></div><div><span>🚚 Delivery</span><span class="${delivery(t)?'':'free'}">${delivery(t)?'₹'+delivery(t):'FREE 🎉'}</span></div>${t<1000?`<p class="dnote">Add ₹${1000-t} more for FREE delivery 🎉</p>`:''}<div class="ctot">Total: ₹${t+delivery(t)}</div></div><div class="ordbtns"><button class="btn alt" onclick="checkout()">Order via WhatsApp 💬</button></div>`}
 function orderText(links){
  const total=cart.reduce((a,i)=>a+i.price*i.qty,0);
  return `Hi CROCHET FARM! 🧶💗\n\nI'd like to place an order!\n\n🛍️ ORDER DETAILS:\n\n`+
