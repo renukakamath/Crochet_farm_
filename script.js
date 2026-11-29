@@ -392,7 +392,9 @@ async function sendWA(text,files,num){
   catch(e){if(e&&e.name==='AbortError')return}
  }
  if(files.length)toast('Photos can’t attach here – please add them in the chat 📷');
- window.open(`https://wa.me/${num||WA}?text=${encodeURIComponent(text)}`,'_blank');
+ const url=`https://wa.me/${num||WA}?text=${encodeURIComponent(text)}`;
+ const w=window.open(url,'_blank');
+ if(!w)location.href=url;                          // popup blocked → open in same tab
 }
 const urlFile=async(u,name)=>{try{const b=await (await fetch(u)).blob();const ext=(b.type.split('/')[1]||'jpg').replace('jpeg','jpg');return new File([b],name+'.'+ext,{type:b.type||'image/jpeg'})}catch(e){return null}};
 
@@ -489,13 +491,18 @@ $('cats').insertAdjacentHTML('beforebegin',`<section id="idea" class="idea"><h2>
 <div><label for="idMax">Max budget (₹)</label><input id="idMax" type="number" inputmode="numeric" min="0" placeholder="800"></div></div>
 
 <button class="btn alt" onclick="sendIdea()">Send Idea via WhatsApp 💬</button></div></section>`);
+
+/* Sends idea + budget to WhatsApp (no file upload) */
 function sendIdea(){
  const t=$('idT').value.trim(),a=$('idMin').value,b=$('idMax').value;
  if(!t)return toast('Please write your idea 💡');
  if(a&&b&&+b<+a)return toast('Max budget must be more than min');
  const bud=a&&b?`₹${a} – ₹${b}`:a?`Min ₹${a}`:b?`Max ₹${b}`:'Not specified';
- const files=[...$('idF').files].slice(0,5);
- sendWA(`Hi CROCHET FARM! 🧶💡\nI have a new idea for a custom crochet piece:\n\n📝 Idea:\n${t}\n\n💰 Budget: ${bud}\n\nPlease let me know if you can make it. Thank you! 🌸`,files,IDEA_WA)}
+ const msg=`Hi CROCHET FARM! 🧶💡\nI have a new idea for a custom crochet piece:\n\n📝 Idea:\n${t}\n\n💰 Budget: ${bud}\n\nPlease let me know if you can make it. Thank you! 🌸`;
+ const url=`https://wa.me/${IDEA_WA}?text=${encodeURIComponent(msg)}`;
+ const w=window.open(url,'_blank');
+ if(!w)location.href=url;                          // popup blocked -> open in same tab
+}
 
 /* ===== 7. UI bits ===== */
 $('q').placeholder='Search name or item code (BG001)…';
