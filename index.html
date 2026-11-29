@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3f8f3a">
+<link rel="icon" id="fav">
+<title>CROCHET FARM – Handmade with Love</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:wght@600;800&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+<div class="logo" onclick="go('home')">
+    <img src="images/640428372_17913045636335634_6248049477991189338_n(1).jpg" alt="Crochet Farm Logo" class="logo-img">
+    CROCHET FARM
+</div>
+  <div class="search"><input id="q" placeholder="Search name or item code…" oninput="doSearch(this.value)"></div>
+  <nav>
+    <button class="nb" onclick="go('home')">Home</button>
+    <button class="nb" onclick="go('bouquet')">💐 Bouquet</button>
+    <button class="nb cartbtn" onclick="go('cart')">🛒 Cart<span id="cc">0</span></button>
+  </nav>
+</header>
+
+<div id="v-home">
+  <div class="hero">
+    <div class="hl">
+      <h1>Handmade<em>with Love</em></h1>
+      <p>Cute, cozy crochet creations stitched one loop at a time in Kerala 🌸</p>
+      <a class="btn" href="#cats" onclick="document.getElementById('cats').scrollIntoView({behavior:'smooth'});return false">Shop Now</a><button class="btn sun" onclick="go('bouquet')">Make Your Bouquet</button>
+    </div>
+    <div class="arch" id="arch"></div>
+  </div>
+  <div class="trust"><span>🧶<br>Handmade Crochet Gifts</span><span>🚚<br>Pan India</span><span>⏳<br>Order 2–3 days in advance</span><span>💖<br>100+ Happy Customers</span></div>
+  <!-- "Share Your Idea" section is inserted here automatically by script.js (before the categories) -->
+  <section id="cats"><h2>Shop by Category</h2><div class="cats" id="catGrid"></div></section>
+  <section><h2>Our Favourites</h2><div class="grid" id="featGrid"></div></section>
+</div>
+
+<div id="v-list" class="hide"><section>
+  <h2 id="lt"></h2>
+  <div class="top" id="chips"></div>
+  <div class="grid" id="listGrid"></div>
+</section></div>
+
+<div id="v-bouquet" class="hide"><section>
+  <h2>Make Your Own Bouquet 💐</h2>
+  <p class="hint">Tap a flower to add it, then <b>drag it</b> inside the bouquet. Select a flower to <b>rotate ↺ ↻</b>, change its <b>size</b>, or remove it with ✕. Or try <b>Name Bouquet</b> to get a flower for each letter of a name.</p>
+  <div class="top"><button class="chip on" id="m0" onclick="setMode(0)">🌸 Pick Flowers</button><button class="chip" id="m1" onclick="setMode(1)">🔤 Name Bouquet</button></div>
+  <div class="bq">
+    <div class="pal" id="fl"></div>
+    <div class="studio">
+      <div class="stage" id="stage"><svg class="ov" viewBox="0 0 340 420"><path d="M58 205L38 120Q66 98 92 132Q114 92 146 128Q170 88 194 128Q226 92 248 132Q274 98 302 120L282 205L204 406L136 406Z" style="fill:var(--wc,#8cc084)"/><path d="M58 205L38 120Q66 98 92 132Q114 92 146 128Q170 88 194 128Q226 92 248 132Q274 98 302 120L282 205L204 406L136 406Z" fill="#000" opacity=".25"/><g stroke="#000" stroke-opacity=".12" stroke-width="2" fill="none"><path d="M92 132Q100 200 150 400"/><path d="M194 128Q190 200 186 400"/><path d="M248 132Q240 200 200 400"/></g></svg><svg id="stems" class="ov" viewBox="0 0 340 420"></svg><div id="flw"></div><svg class="ov" viewBox="0 0 340 420"><defs><linearGradient id="sh" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".2"/><stop offset=".3" stop-color="#fff" stop-opacity=".3"/><stop offset=".55" stop-color="#000" stop-opacity=".08"/><stop offset=".8" stop-color="#fff" stop-opacity=".25"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient></defs>
+        <path d="M42 178Q68 158 94 186Q120 160 150 190Q170 168 190 190Q220 160 246 186Q272 158 298 178L202 408Q170 414 138 408Z" style="fill:var(--wc,#8cc084)"/><path d="M42 178Q68 158 94 186Q120 160 150 190Q170 168 190 190Q220 160 246 186Q272 158 298 178L202 408Q170 414 138 408Z" fill="url(#sh)"/>
+        <g fill="none" stroke-linecap="round"><g stroke="#000" stroke-opacity=".14" stroke-width="2"><path d="M94 186Q110 300 150 405"/><path d="M150 190Q158 300 160 408"/><path d="M190 190Q182 300 180 408"/><path d="M246 186Q230 300 192 405"/><path d="M68 175Q90 300 140 405"/><path d="M272 175Q250 300 200 405"/></g>
+          <g stroke="#fff" stroke-opacity=".4" stroke-width="2"><path d="M98 186Q114 300 153 405"/><path d="M154 190Q162 300 163 408"/><path d="M186 190Q179 300 177 408"/><path d="M242 186Q226 300 189 405"/></g></g>
+        <g stroke="#c9961f" stroke-width="1.2"><path d="M168 306Q150 350 128 392L142 398Q166 352 176 308Z" fill="#f6c445"/><path d="M172 306Q190 350 212 392L198 398Q174 352 164 308Z" fill="#f6c445"/><path d="M87 282Q170 306 253 282L249 298Q170 322 91 298Z" fill="#f6c445"/><path d="M170 302Q126 268 112 296Q112 326 170 306Z" fill="#f9d56e"/><path d="M170 302Q214 268 228 296Q228 326 170 306Z" fill="#f9d56e"/><circle cx="170" cy="303" r="8" fill="#f6c445"/></g></svg></div>
+      <div class="opts"><b>Wrapper:</b><span id="wsw" style="display:flex;gap:8px"></span></div>
+      <div class="sum" id="bsum"></div>
+      <div class="row"><button class="btn" onclick="addBouquet()">Add Bouquet to Cart</button><button class="chip" onclick="bq.pop();sel=-1;drawBq()">↶ Undo</button><button class="chip" onclick="bq=[];sel=-1;drawBq()">Clear</button></div>
+    </div>
+  </div>
+</section></div>
+
+<div id="v-cart" class="hide"><section style="max-width:760px"><h2>Your Cart 🛒</h2><div id="cartBody"></div></section></div>
+
+<footer>
+  <span class="logo"><img src="images/640428372_17913045636335634_6248049477991189338_n(1).jpg" alt="Crochet Farm Logo" class="logo-img">CROCHET FARM</span>
+  <p>Handmade crochet · Made with love</p>
+  <p style="margin:12px 0"><a href="https://instagram.com/CROCHET_FARM_" target="_blank" rel="noopener">📸 @CROCHET_FARM_</a><a href="https://wa.me/9495795304" target="_blank" rel="noopener">💬 +91 94957 95304</a></p>
+  <p>📍 Kochi, Kerala</p>
+  <p style="margin-top:12px;opacity:.8;font-size:.85rem">© 2026 CROCHET FARM. All rights reserved.</p>
+</footer>
+<div id="toast"></div>
+
+</body>
+</html>
