@@ -53,7 +53,7 @@ const C = {
             ['Cute Panda (Small Size)', 175, 'images/641315413_17912852325335634_8123496702054294214_n.jpg'],
             ['Cute Minion Doll (Small Size)', 175, 'images/642307025_17913476802335634_2146766462125871722_n.jpg'],
             ['Mr. Bean Doll', 350, 'images/639530704_1280475197470714_230306235479076189_n.jpg','https://www.instagram.com/crochet_farm_/reel/DVAxXUDEZ7N/'],
-            ['Cute Minion Doll (Small Size)', 175, 'images/642307025_17913476802335634_2146766462125871722_n.jpg'],
+          
             ['Cute Minion Car Hanging Doll (Small Size)', 175, 'images/642855859_1596002024943080_3453125178306043944_n.jpg', 'https://www.instagram.com/crochet_farm_/reel/DVdHNW2EazU/'],
             ['Cute Tweety Doll', 280, 'images/Screenshot 2026-11-26 143203.png', 'https://www.instagram.com/crochet_farm_/reel/Dchu1zJR3M5/'],
             ['Spider-Gwen Doll', 175, 'images/747807743_17936856855335634_1808088059662284116_n.jpg'],
@@ -74,6 +74,7 @@ const C = {
         '🔑',
         'images/902286121_17957461668335634_1388684164219007664_n.jpg',
         [
+             ['Cute Christmas Chick Keychain ', 150, 'images/compressed_WhatsApp Image 2026-12-05 at 2.59.48 PM.jpeg'],
             ['Green Hat Duck Keychain', 150, 'images/WhatsApp Image 2026-11-26 at 10.17.34 PM.jpeg'],
             ['Spider-Man Keychain', 100, 'images/902286121_17957461668335634_1388684164219007664_n.jpg'],
             ['Blue Hat Duck Keychain', 150, 'images/WhatsApp Image 2026-11-26 at 10.17.35 PM.jpeg'],
@@ -173,6 +174,8 @@ const C = {
         '🎀',
         'images/628177847_17910597891335634_4344710904238553462_n.jpg',
         [
+                  ['Red Hair Bow', 80, 'images/compressed_WhatsApp Image 2026-12-05 at 2.59.47 PM.jpeg'],
+                        ['Red HairBand', 80, 'images/compressed_Gemini_Generated_Image_eevf1peevf1peevf.png'],
             ['Gajra (Small Size)', 150, 'images/Screenshot 2026-11-26 142201.png', 'https://www.instagram.com/crochet_farm_/reel/DcaB1s3srKR/'],
             ['Hair Bow (Small Size)', 80, 'images/628177847_17910597891335634_4344710904238553462_n.jpg'],
             ['Sunflower Hair Tie', 80, 'images/640155182_17912344062335634_1191871158588474725_n.jpg'],
@@ -207,6 +210,7 @@ const C = {
         '🎁',
         'images/658864609_17924825856335634_4554380406635079305_n.jpg',
         [
+             ['Cute Christmas Crochet Gift Hamper', 299, 'images/compressed_Gemini_Generated_Image_b57n1rb57n1rb57n.png'],
             ['Crochet Hamper (7 Items)', 500, 'images/684265685_17924744169335634_470981447490543307_n.jpg'],
             ['Gift Hamper (Sunflower Pot, Pouch, Bow and Minion)', 475, 'images/658864609_17924825856335634_4554380406635079305_n.jpg'],
             ['Yellow Crochet Gift Hamper', 475, 'images/730437059_17933768592335634_1930417700318594683_n.jpg'],
