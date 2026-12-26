@@ -46,8 +46,13 @@ const C = {
         '🧸',
         'images/642307025_17913476802335634_2146766462125871722_n.jpg',
         [
+             ['SuperMan Doll', 175, 'images/01_batman.jpg'],
+                ['BatMan Doll', 175, 'images/02_superman.jpg'],
+                 ['pink Bear', 175, 'images/08_pink_bear.Jpg'],
+                     ['Blue Plushy', 175, 'images/16_blue_plush_in_box.Jpg'],
+                 
             ['Spider-Man Web Doll', 175, 'images/731736068_17934790494335634_1615281539882912553_n.jpg', 'https://www.instagram.com/crochet_farm_/reel/DaXNOFYRzGZ/'],
-            ['Reversible Doll', 250, 'images/654374965_17916512121335634_5261987899134523572_n.jpg', 'https://www.instagram.com/crochet_farm_/reel/DWCFC4jEf_r/'],
+            ['Reversible Doll', 280, 'images/654374965_17916512121335634_5261987899134523572_n.jpg', 'https://www.instagram.com/crochet_farm_/reel/DWCFC4jEf_r/'],
             ['Reversible Octopus', 280, 'images/624945774_3767245713582679_6953569543869063161_n.jpg', 'https://www.instagram.com/crochet_farm_/reel/DUKnC9gEWiy/'],
             ['Rose Reversible Doll', 320, 'images/655832799_17917869639335634_8810073497531002002_n.jpg', 'https://www.instagram.com/crochet_farm_/reel/DWSpQp8kZDb/'],
             ['Cute Panda (Small Size)', 175, 'images/641315413_17912852325335634_8123496702054294214_n.jpg'],
@@ -58,7 +63,7 @@ const C = {
             ['Cute Tweety Doll', 280, 'images/Screenshot 2026-11-26 143203.png', 'https://www.instagram.com/crochet_farm_/reel/Dchu1zJR3M5/'],
             ['Spider-Gwen Doll', 175, 'images/747807743_17936856855335634_1808088059662284116_n.jpg'],
             ['Pikachu Doll', 175, 'images/645688724_17914503348335634_7445612514969575192_n.jpg'],
-            ['Cute Bubbu Doll', 175, 'images/648223909_17914831773335634_450039478315650729_n.jpg'],
+            ['Cute Bubbu Doll', 175, 'images/04_panda.jpg'],
             ['Penguin (Small Size)', 150, 'images/650210431_17915161872335634_332406066369351973_n.jpg'],
             ['Little Krishna Doll', 200, 'images/656290204_17918634423335634_548779099766071585_n.jpg'],
             ['Little Ganapathi Doll', 200, 'images/Screenshot 2026-11-26 142455.png'],
@@ -66,7 +71,12 @@ const C = {
             ['Grey Elephant Doll (Medium Size)', 280, 'images/757201971_17938782681335634_3431606544981723826_n.jpg'],
             ['Cute Rabbit Doll (Medium Size)', 280, 'images/743288806_17937579594335634_3683248788743020536_n.jpg'],
             ['Wolverine Doll', 240, 'images/Screenshot 2026-11-26 143224.png', 'https://www.instagram.com/crochet_farm_/reel/DcYOr4ORUQD/'],
-            ['Grogu Doll', 240, 'images/Screenshot 2026-11-26 143239.png', 'https://www.instagram.com/crochet_farm_/reel/DcYOr4ORUQD/']
+            ['Grogu Doll', 240, 'images/Screenshot 2026-11-26 143239.png', 'https://www.instagram.com/crochet_farm_/reel/DcYOr4ORUQD/'],
+             
+          
+         
+            
+            
         ]
     ],
 
@@ -74,6 +84,17 @@ const C = {
         '🔑',
         'images/902286121_17957461668335634_1388684164219007664_n.jpg',
         [
+             ['Cute Bunny with Flower', 120, 'images/03_bunny_keychain.jpg'],
+              ['Cute chick with Heart', 120, 'images/05_bird_with_heart.Jpg'],
+              ['lamb', 100, 'images/07_lamb.Jpg'],
+                ['Star Keychain', 80, 'images/09_star_keychain.Jpg'],
+                 ['yellow chick', 120, 'images/06_yellow_chick_keychain.Jpg'],
+                    ['Cute Koala bunny', 120, 'images/14_koala.Jpg'],
+                    ['Purple chick', 150, 'images/19_lilac_chick.Jpg'],
+                    
+                 
+                  
+              
              ['Cute Christmas Chick Keychain ', 150, 'images/compressed_WhatsApp Image 2026-12-05 at 2.59.48 PM.jpeg'],
             ['Green Hat Duck Keychain', 150, 'images/WhatsApp Image 2026-11-26 at 10.17.34 PM.jpeg'],
             ['Spider-Man Keychain', 100, 'images/902286121_17957461668335634_1388684164219007664_n.jpg'],
@@ -85,13 +106,13 @@ const C = {
             ['Orange Duck Keychain', 150, 'images/WhatsApp Image 2026-11-26 at 10.17.39 PM.jpeg'],
             ['Sunflower Keychain', 80, 'images/Screenshot 2026-11-28 153803.png'],
             ['Car Keychain', 80, 'images/Screenshot 2026-11-26 142524.png'],
-            ['Blue Small Elephant Keychain', 120, 'images/752682109_17938089504335634_3589142619659566871_n.jpg'],
+            ['Blue Small Elephant Keychain', 150, 'images/752682109_17938089504335634_3589142619659566871_n.jpg'],
             ['Cute Pair of Bunny Keychains', 280, 'images/710280207_17929086687335634_2443746602375042614_n.jpg'],
-            ['Cute Rabbit Keychain (Pink Bow)', 120, 'images/700971156_17926529172335634_7373329822979228416_n.jpg'],
-            ['Cute Chick Keychain', 80, 'images/670548806_1674438516896580_7702338858813522321_n.jpg'],
+            ['Cute Rabbit Keychain (Pink Bow)', 150, 'images/700971156_17926529172335634_7373329822979228416_n.jpg'],
+            ['Cute Chick Keychain', 120, 'images/670548806_1674438516896580_7702338858813522321_n.jpg'],
             ['Cute Tortoise Keychain', 80, 'images/656283225_17917228614335634_8089014216827064768_n.jpg', 'https://www.instagram.com/crochet_farm_/reel/DWJ02q6kX-B/'],
             ['Ring Holder Keychain', 120, 'images/Screenshot 2026-11-27 214746.png', 'https://www.instagram.com/crochet_farm_/reel/Db0bPl7xBIJ/'],
-            ['Cute Bouquet Keychain', 100, 'images/Screenshot 2026-11-28 150227.png'],
+            ['Cute Bouquet Keychain', 120, 'images/Screenshot 2026-11-28 150227.png'],
             ['Duddu and Bubbu Keychain', 300, 'images/Screenshot 2026-11-28 150343.png'],
             ['Honey Bee Keychain', 120, 'images/Screenshot 2026-11-28 150315.png'],
             ['Hello Kitty Face Keychain', 80, 'images/658068213_17917612344335634_2835322029685943322_n.jpg'],
@@ -103,6 +124,11 @@ const C = {
         '🎀',
         'images/902592124_1820983512562969_4829427819834051265_n.jpg',
         [
+
+            
+           
+            ['Orange Duck', 100, 'images/13_orange_duck.Jpg'],
+            ['Green Duck', 100, 'images/15_green_duck.Jpg'],
             ['Tomato Bag Charm', 80, 'images/Screenshot 2026-11-28 153600.png', 'https://www.instagram.com/crochet_farm_/reel/DT0g6zREcIh/'],
             ['Chick AirPods Bag Charm', 80, 'images/902592124_1820983512562969_4829427819834051265_n.jpg', 'https://www.instagram.com/crochet_farm_/reel/DfuIBIjRNWr/'],
             ['Joker AirPods Bag Charm', 80, 'images/651002600_1662658271835525_1169047387349556951_n.jpg'],
@@ -110,7 +136,7 @@ const C = {
             ['Murli Bag Charm', 80, 'images/670186602_17921331414335634_3952820810938594513_n.jpg'],
             ['Daisy Bag Charm', 80, 'images/747526480_17936855727335634_5634333047625254949_n.jpg'],
             ['Lotus Bag Charm', 80, 'images/828562144_17949159057335634_6552874681434149940_n.jpg', 'https://www.instagram.com/crochet_farm_/reel/Ddx5pxbxPkf/'],
-            ['Long-Neck Sid Bag Charm', 100, 'images/Screenshot 2026-11-26 142403.png', 'https://www.instagram.com/crochet_farm_/reel/DdduUh-xb6L/'],
+            ['Long-Neck Sid Bag Charm', 120, 'images/Screenshot 2026-11-26 142403.png', 'https://www.instagram.com/crochet_farm_/reel/DdduUh-xb6L/'],
             ['Key Holder Bag Charm', 80, 'images/Screenshot 2026-11-28 153621.png', 'https://www.instagram.com/crochet_farm_/reel/DT-nGLXkQXe/'],
             ['Strawberry Bag Charm', 80, 'images/Screenshot 2026-11-28 153646.png'],
             ['Lipstick Holder Bag Charm', 80, 'images/Screenshot 2026-11-28 153715.png', 'https://www.instagram.com/crochet_farm_/reel/DVU2oVVkV7A/']
@@ -121,9 +147,12 @@ const C = {
         '🪴',
         'images/718264995_17930234961335634_8588735163897730994_n.jpg',
         [
+ ['Red Rose Pot', 200, 'images/20_red_rose_pot.jpg'],
+             ['Daisy Mini Pot', 200, 'images/Screenshot 2026-11-28 152142.png'],
             ['Sunflower Pot', 200, 'images/Screenshot 2026-11-27 214722.png', 'https://www.instagram.com/crochet_farm_/reel/DWITMJfkaWn/'],
             ['Tulip Pot', 200, 'images/718264995_17930234961335634_8588735163897730994_n.jpg'],
-            ['Daisy Mini Pot', 200, 'images/Screenshot 2026-11-28 152142.png']
+           
+            
         ]
     ],
 
@@ -141,6 +170,10 @@ const C = {
         '💐',
         'images/747762317_17937127701335634_7273135121593293485_n.jpg',
         [
+                ['2 Sunflower Bouquet', 500, 'images/11_sunflower_bouquet.Jpg'],
+                    ['lily bouquet', 700, 'images/10_lily_bouquet.Jpg'],
+
+                    
             ['Forever Pink and White Rose Bouquet', 880, 'images/Screenshot 2026-11-26 142649.png'],
             ['Forever Red Rose Bouquet', 880, 'images/Screenshot 2026-11-28 160109.png'],
             ['Sunflower Bunch', 550, 'images/782209364_17943565884335634_1003406219494579987_n.jpg'],
@@ -160,12 +193,16 @@ const C = {
         '👝',
         'images/Screenshot 2026-11-26 222549.png',
         [
+             ['Blue Pouch with dog', 120, 'images/12_blue_pouch.Jpg'],
+              ['Green Money Pouch', 120, 'images/18_green_card_holder.Jpg'],
+                  ['Flower top Pouch', 150, 'images/17_flower_top_pouch.Jpg'],
+              
             ['Blue or Yellow Pouch', 120, 'images/Screenshot 2026-11-28 162457.png', 'https://www.instagram.com/crochet_farm_/reel/Dfhvd78xkGo/'],
-            ['Cute Blue Pouch', 80, 'images/Screenshot 2026-11-26 222528.png'],
-            ['Cute Bear Pouch', 80, 'images/Screenshot 2026-11-26 222549.png', 'https://www.instagram.com/crochet_farm_/reel/DWv9JN7kUS9/'],
+            ['Cute Blue Pouch', 100, 'images/Screenshot 2026-11-26 222528.png'],
+            ['Cute Bear Pouch', 100, 'images/Screenshot 2026-11-26 222549.png', 'https://www.instagram.com/crochet_farm_/reel/DWv9JN7kUS9/'],
             ['Round Daisy Pouch', 80, 'images/Screenshot 2026-11-26 222617.png', 'https://www.instagram.com/crochet_farm_/reel/DVkrBPnEcqA/'],
             ['Cute Cat Pouch', 80, 'images/Screenshot 2026-11-28 153926.png'],
-            ['White and Pink Pouch', 80, 'images/Screenshot 2026-11-26 222638.png', 'https://www.instagram.com/crochet_farm_/reel/DV_ZWzbEZAB/'],
+            ['White and Pink Pouch', 120, 'images/Screenshot 2026-11-26 222638.png', 'https://www.instagram.com/crochet_farm_/reel/DV_ZWzbEZAB/'],
             ['Sunflower Pouch', 80, 'images/660816897_17920325934335634_2270423152731395126_n.jpg']
         ]
     ],
@@ -186,7 +223,7 @@ const C = {
             ['Tulip Hairband', 80, 'images/656283324_17917332645335634_3946970066631418213_n.jpg', 'https://www.instagram.com/crochet_farm_/reel/DUvHLS4kQEl/'],
             ['Pink Hairband', 80, 'images/650968244_17915786217335634_4415864774556893384_n.jpg'],
             ['Long Bow (Multicolour)', 100, 'images/689051138_17924673426335634_4145429001541053440_n.jpg'],
-            ['Bandana (Multicolour)', 100, 'images/763992648_17940426534335634_4683131967453086135_n.jpg', 'https://www.instagram.com/crochet_farm_/reel/DWtXX2rkSmM/'],
+            ['Bandana (Multicolour)', 120, 'images/763992648_17940426534335634_4683131967453086135_n.jpg', 'https://www.instagram.com/crochet_farm_/reel/DWtXX2rkSmM/'],
             ['Vadamalli Hair Tie', 120, 'images/731644499_17936147244335634_2108648077543540902_n.jpg'],
             ['Pandala Tie', 250, 'images/618910838_17907722085335634_337100662404351984_n.jpg', 'https://www.instagram.com/crochet_farm_/p/DTmnZtYjZHB/'],
             ['Flower Crown Tie', 120, 'images/657864136_17918855949335634_6090450994541318623_n.jpg'],
