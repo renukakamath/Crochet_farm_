@@ -46,8 +46,8 @@ const C = {
         '🧸',
         'images/642307025_17913476802335634_2146766462125871722_n.jpg',
         [
-             ['SuperMan Doll', 175, 'images/01_batman.jpg'],
-                ['BatMan Doll', 175, 'images/02_superman.jpg'],
+             ['BatMan Doll', 175, 'images/01_batman.jpg'],
+                ['SuperMan Doll', 175, 'images/02_superman.jpg'],
                  ['pink Bear', 175, 'images/08_pink_bear.jpg'],
                      ['Blue Plushy', 175, 'images/16_blue_plush_in_box.jpg'],              
             ['Spider-Man Web Doll', 175, 'images/731736068_17934790494335634_1615281539882912553_n.jpg', 'https://www.instagram.com/crochet_farm_/reel/DaXNOFYRzGZ/'],
