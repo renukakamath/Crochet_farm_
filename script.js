@@ -83,7 +83,12 @@ const C = {
         '🔑',
         'images/902286121_17957461668335634_1388684164219007664_n.jpg',
         [
+            ['Cute SpongeBob', 150, 'images/WhatsApp Image 2027-01-02 at 12.13.33 PM-348x464.jpg'],
+            ['Cute Patrick Star', 150, 'images/WhatsApp Image 2027-01-02 at 12.13.33 PM (1)-960x1280.jpg'],
+            ['Cute judy Hoops', 175, 'images/WhatsApp Image 2027-01-02 at 5.29.31 PM-348x464.jpg'],
+            ['Cute Nick Wilde', 175, 'images/WhatsApp Image 2027-01-02 at 5.29.43 PM-362x483.jpg'],
              ['Cute Bunny with Flower', 120, 'images/03_bunny_keychain.jpg'],
+
               ['Cute chick with Heart', 120, 'images/05_bird_with_heart.jpg'],
               ['lamb', 100, 'images/07_lamb.jpg'],
                 ['Star Keychain', 80, 'images/09_star_keychain.jpg'],
